@@ -1,0 +1,18 @@
+{
+  "h5py-3.13.0-cp313-cp313-macosx_11_0_arm64.whl": {
+    "url": "https://files.pythonhosted.org/packages/1b/86/ad4a4cf781b08d4572be8bbdd8f108bb97b266a14835c640dc43dafc0729/h5py-3.13.0-cp313-cp313-macosx_11_0_arm64.whl",
+    "sha256": "e79d8368cd9295045956bfb436656bea3f915beaa11d342e9f79f129f5178763"
+  },
+  "numpy-2.3.2-cp313-cp313-macosx_14_0_arm64.whl": {
+    "url": "https://files.pythonhosted.org/packages/78/45/d4698c182895af189c463fc91d70805d455a227261d950e4e0f1310c2550/numpy-2.3.2-cp313-cp313-macosx_14_0_arm64.whl",
+    "sha256": "dd937f088a2df683cbb79dda9a772b62a3e5a8a7e76690612c2737f38c6ef1b6"
+  },
+  "scipy-1.18.1-cp313-cp313-macosx_14_0_arm64.whl": {
+    "url": "https://files.pythonhosted.org/packages/9a/d7/21d890274f75ea37a8209d5519e72da3da90302e3b9fb8397a0918386a62/scipy-1.18.1-cp313-cp313-macosx_14_0_arm64.whl",
+    "sha256": "ea324d9dd34c38bfb9bec8ca4d1b407db97dbb74029f566b8e322b1b6fe56fe6"
+  },
+  "cpython-3.13.18+20261215-aarch64-apple-darwin-install_only_stripped.tar.gz": {
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18%2B20261215-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "sha256": "d48c41b0e03bb060c3a87e18b00e4b1947671fb0286fa6c9066e1637f40c82c8"
+  }
+}

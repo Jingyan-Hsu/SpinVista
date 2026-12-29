@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+here="$(cd "$(dirname "$0")" && pwd -P)"
+exec "$here/python/bin/python3.13" -E -s -B "$here/worker.py"

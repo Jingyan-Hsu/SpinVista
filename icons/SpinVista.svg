@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>SpinVista</title>
+  <desc>A tapered blue ribbon winds around a slender red axis.</desc>
+  <rect x="100" y="100" width="824" height="824" rx="194" fill="white"/>
+  <g transform="translate(512 512) scale(2.065 2.035) translate(-230.5 -223)">
+    <rect x="227" y="46.5" width="13" height="351" rx="6.5" fill="#ff210b"/>
+    <path fill="#003df6" d="M261 76C345 76 377 93 320 117C265 140 166 171 141.5 188C149 205 232 216 284 231C344 248 366 272 343 305C324 332 276 342 208 350C164 355 135 364 115 374C151 346 254 330 310.5 301.5C289 273 175 273 122 239C86 215 96 171 145 146C193 121 254 113 305 102C367 89 307 78 261 76Z"/>
+    <path d="M227 193H240V289H227Z" fill="#ff210b"/>
+  </g>
+</svg>

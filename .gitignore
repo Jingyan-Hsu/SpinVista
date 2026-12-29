@@ -1,0 +1,16 @@
+/dist/
+/target/
+/build/
+/.build-env/
+__pycache__/
+*.log
+/preview.png
+*.h5
+*.hdf5
+*.zulf.json
+*.zip
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.venv/
