@@ -1,5 +1,7 @@
 name: Build SpinVista
 on:
+  push:
+    tags: ["v*.*.*"]
   workflow_dispatch:
 
 permissions:
@@ -36,3 +38,27 @@ jobs:
           name: SpinVista-${{ matrix.os }}
           path: dist/SpinVista-*.zip
           if-no-files-found: error
+
+  release:
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: SpinVista-*
+          merge-multiple: true
+      - name: Verify archives and publish both downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          files=(SpinVista-macOS-Apple-Silicon.zip SpinVista-Windows-AMD64.zip)
+          for file in "${files[@]}"; do unzip -tq "$file"; done
+          sha256sum "${files[@]}" > SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "SpinVista $GITHUB_REF_NAME" \
+            --notes "Download the ZIP for your platform and extract it before launching. The macOS build requires Apple silicon and macOS 14 or later. It is locally signed and has no Apple notarization. The Windows build is for x64. SHA256SUMS.txt contains checksums for both downloads." \
+            "${files[@]}" SHA256SUMS.txt

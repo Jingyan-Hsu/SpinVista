@@ -133,7 +133,7 @@ Clone this repository or extract the ZIP from **Code > Download ZIP**. The suppl
 
 ### macOS on Apple silicon
 
-On macOS 14 or newer, install Xcode Command Line Tools, stable Rust and Python 3.9 or newer. From the project directory in an Apple silicon Terminal session, run `bash build-macos.command` with an internet connection. The build downloads the pinned arm64 runtime and wheels in **macos/runtime-lock.json** and checks their SHA-256 values before use. It runs the Rust and Python tests, signs the bundle locally, runs the packaged tests and writes **dist/SpinVista-macOS-Apple-Silicon.zip**. Extract the ZIP in Finder and open **START HERE.md** for the test command and sample stack launcher. Local signing does not include Apple notarization. The build workflow is also available as a manual GitHub Actions task when the extracted project is the repository root.
+On macOS 14 or newer, install Xcode Command Line Tools, stable Rust and Python 3.9 or newer. From the project directory in an Apple silicon Terminal session, run `bash build-macos.command` with an internet connection. The build downloads the pinned arm64 runtime and wheels in **macos/runtime-lock.json** and checks their SHA-256 values before use. It runs the Rust and Python tests, signs the bundle locally, runs the packaged tests and writes **dist/SpinVista-macOS-Apple-Silicon.zip**. Extract the ZIP in Finder and open **START HERE.md** for the test command and sample stack launcher. Local signing does not include Apple notarization. The GitHub Actions workflow supports manual test builds. Pushing a version tag such as `v0.1.0` publishes both ZIPs and SHA-256 checksums to GitHub Releases after both platforms pass verification.
 
 ### Windows
 
