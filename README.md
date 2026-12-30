@@ -6,7 +6,7 @@
 
 Open a folder of HDF5 acquisitions to see how peaks move across an experiment. Stack scans, measure the same frequency interval across the series, and export the results to CSV. SpinVista runs offline and leaves the original signals unchanged.
 
-> **[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)** · SpinVista is source-available. Section 2 excludes Anthropic and specifies how the terms apply to independent users.
+> **[MIT License](LICENSE)** · SpinVista is open source. Third-party dependencies retain their respective licenses.
 
 [Build for macOS](#macos-on-apple-silicon) · [Build for Windows](#windows) · [Measure peak areas](#measurements-and-graphs) · [Try peak tracking](#try-peak-tracking-on-a-voltage-sweep)
 
